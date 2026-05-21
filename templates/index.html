@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>M4A → MP3 Converter</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="static/style.css">
+</head>
+
+<body>
+
+    <div class="card">
+
+        <div class="top">
+
+            <div class="album">
+                🎧
+            </div>
+
+            <div class="title-area">
+                <h1>M4A → MP3</h1>
+
+                <p>
+                    音声ファイルをアップロードするだけ。<br>
+                    シンプル操作でMP3へ変換できます。
+                </p>
+            </div>
+
+        </div>
+
+        <div class="wave">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+
+        <form action="/" method="POST" enctype="multipart/form-data">
+
+            <div class="upload-box">
+
+                <div class="upload-label">
+                    M4Aファイルを選択
+                </div>
+
+                <input type="file" name="file" accept=".m4a" required>
+
+            </div>
+
+            <button class="convert-btn" type="submit">
+                MP3に変換
+            </button>
+
+        </form>
+
+        <div class="bottom-note">
+            対応形式：M4A<br>
+            ブラウザ上でかんたん変換
+        </div>
+
+    </div>
+
+</body>
+</html>
